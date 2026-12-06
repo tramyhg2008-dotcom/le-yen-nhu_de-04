@@ -1,0 +1,12 @@
+{
+  "name": "chovietso-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data Analytics Agent · Chợ Việt Số, có đăng nhập (Vercel)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "verify": "node test/verify.mjs ./data/"
+  }
+}
